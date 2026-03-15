@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Request Interceptor</h1>
+
+    <div class="status-bar">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="statusText">Disconnected</span>
+      <button id="reconnectBtn" class="btn-small">Reconnect</button>
+    </div>
+
+    <div class="section">
+      <div class="section-header">
+        <h2>Active Tab</h2>
+        <button id="attachBtn" class="btn-primary">Attach Debugger</button>
+      </div>
+      <p id="tabInfo" class="tab-info"></p>
+    </div>
+
+    <div class="section">
+      <h2>Rules <span id="ruleCount" class="badge">0</span></h2>
+      <div id="rulesList" class="rules-list">
+        <p class="empty-state">No rules configured</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

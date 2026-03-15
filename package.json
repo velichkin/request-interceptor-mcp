@@ -1,0 +1,7 @@
+{
+  "name": "request-interceptor-mcp",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
+}
